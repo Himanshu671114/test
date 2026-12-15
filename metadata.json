@@ -1,0 +1,6 @@
+{
+  "name": "FitStreak — Fitness and Activity Tracker",
+  "description": "Track daily physical activities, monitor weekly active-minutes goals, explore activity analytics, and stay consistent with smart movement alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
